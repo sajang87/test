@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="직업군인(장교·부사관)을 위한 심리 유형 테스트. 20가지 현실적인 시나리오로 당신의 16가지 유형을 분석합니다.">
+  <meta property="og:title" content="나는 어떤 군인형 인간인가?">
+  <meta property="og:description" content="직업군인의 현실적인 고민 20가지로 분석하는 심리 유형 테스트">
+  <title>전장 심리 테스트 — 나는 어떤 군인형 인간인가?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- ══════════════ 인트로 화면 ══════════════ -->
+  <div id="screen-intro" class="screen">
+    <div class="badge">🎖️</div>
+    <p class="title-sub">Military Psychology Test</p>
+    <h1 class="title-main">나는 어떤<br><span>군인형</span> 인간인가?</h1>
+    <div class="divider"></div>
+    <p class="title-desc">
+      군인이라는 직업 속 극한의 상황들.<br>
+      당신은 어떻게 판단하고, 행동하고, 버팁니까?<br>
+      20가지 시나리오에 솔직하게 답하세요.<br>
+      결과는 당신도 몰랐던 당신을 보여줄 것입니다.
+    </p>
+    <div class="divider"></div>
+    <p class="intro-meta">
+      ▪ 16가지 유형 &nbsp;·&nbsp; 복합 심리 분석 &nbsp;·&nbsp; 직업군인 행동 패턴 기반
+    </p>
+    <button class="btn-start" onclick="App.start()">▶ 테스트 시작</button>
+  </div>
+
+  <!-- ══════════════ 퀴즈 화면 ══════════════ -->
+  <div id="screen-quiz" class="screen">
+    <div class="progress-bar-wrap">
+      <div class="progress-top">
+        <span class="progress-label">▪ Mission Progress</span>
+        <span class="progress-num" id="prog-num">0 / 20</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="prog-fill" style="width:0%"></div>
+      </div>
+    </div>
+    <div class="q-number" id="q-number">Q.01</div>
+    <div class="q-text"   id="q-text"></div>
+    <div class="options"  id="options"></div>
+  </div>
+
+  <!-- ══════════════ 결과 화면 ══════════════ -->
+  <div id="screen-result" class="screen">
+    <div class="result-header">
+      <p class="title-sub">▪ Analysis Complete ▪</p>
+      <div class="result-code" id="res-code"></div>
+      <span class="result-emoji" id="res-emoji"></span>
+      <div class="result-name"  id="res-name"></div>
+    </div>
+    <div class="result-body" id="res-desc"></div>
+    <div class="result-axes" id="res-axes"></div>
+    <div class="strengths-section">
+      <div class="section-title">▪ 핵심 키워드</div>
+      <div class="tag-list" id="res-tags"></div>
+    </div>
+    <div class="famous-box" id="res-famous"></div>
+    <button class="btn-retry" onclick="App.retry()">↺ 다시 테스트하기</button>
+  </div>
+
+</div><!-- /wrapper -->
+
+<script src="/js/data.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
